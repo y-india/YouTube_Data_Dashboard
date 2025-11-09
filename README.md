@@ -5,6 +5,17 @@ This dashboard helps YouTubers and creators **analyze their channel performance,
 
 ---
 
+
+---
+
+### Dashboard link
+
+
+`https://youtubedatadashboard.streamlit.app/`  
+
+
+---
+
 ## What This Dashboard Does
 
 - **Aggregated Metrics:** Views, likes, comments, shares, subscribers, RPM, and engagement ratio per video.  
