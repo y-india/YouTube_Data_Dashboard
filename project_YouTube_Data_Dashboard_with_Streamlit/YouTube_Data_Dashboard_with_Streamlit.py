@@ -34,7 +34,7 @@ def audience_simple(country):
 # -------------------------
 # Load and preprocess data
 # -------------------------
-df_agg = pd.read_csv(r'D:\#PROJECTS\youtuber_helping_streamlit_project\project_YouTube_Data_Dashboard_with_Streamlit\Aggregated_Metrics_By_Video.csv').iloc[1:, :]
+df_agg = pd.read_csv('project_YouTube_Data_Dashboard_with_Streamlit/Aggregated_Metrics_By_Video.csv').iloc[1:, :]
 df_agg.columns = ['Video','Video title','Video publish time','Comments added','Shares','Dislikes','Likes',
                   'Subscribers lost','Subscribers gained','RPM(USD)','CPM(USD)','Average % viewed','Average view duration',
                   'Views','Watch time (hours)','Subscribers','Your estimated revenue (USD)','Impressions','Impressions ctr(%)']
@@ -54,12 +54,12 @@ def load_data():
     df_agg.sort_values('Video publish time', ascending=False, inplace=True)
 
     # Time series
-    df_time = pd.read_csv(r'D:\#PROJECTS\youtuber_helping_streamlit_project\project_YouTube_Data_Dashboard_with_Streamlit\Video_Performance_Over_Time.csv')
+    df_time = pd.read_csv('project_YouTube_Data_Dashboard_with_Streamlit/Video_Performance_Over_Time.csv')
     df_time['Date'] = pd.to_datetime(df_time['Date'], errors='coerce', dayfirst=True)
 
     # Other CSVs
-    df_agg_sub = pd.read_csv(r'D:\#PROJECTS\youtuber_helping_streamlit_project\project_YouTube_Data_Dashboard_with_Streamlit\Aggregated_Metrics_By_Country_And_Subscriber_Status.csv')
-    df_comments = pd.read_csv(r'D:\#PROJECTS\youtuber_helping_streamlit_project\project_YouTube_Data_Dashboard_with_Streamlit\All_Comments_Final.csv')
+    df_agg_sub = pd.read_csv('project_YouTube_Data_Dashboard_with_Streamlit/Aggregated_Metrics_By_Country_And_Subscriber_Status.csv')
+    df_comments = pd.read_csv('project_YouTube_Data_Dashboard_with_Streamlit/All_Comments_Final.csv')
 
     return df_agg, df_agg_sub, df_comments, df_time
 
